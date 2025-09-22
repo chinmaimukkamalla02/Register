@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+ 
+<body>
+    <div class="page-box">
+        <nav class="navbar">
+      <header>
+        <div class="logo">Jabel.</div>
+        <div class="navlink">
+        <a href="home">Home</a>
+        <a href="find">Find a Career</a>
+        <a href="carrer">For Career</a>
+       </div>
+        <div class="nav-icons">
+    <a href="#" class="user"><i class="ri-user-line"></i>
+    <span id="user-count" class="badge">0</span>
+    </a>
+    <a href="#"><i class="ri-notification-3-line"></i></a>
+  </div>   
+       
+  </nav>
+      </header>
+
+      <div class="main-box">
+      <div class="content-box">
+        <div class="image-box">
+          <img id="randomImage" src="https://source.unsplash.com/random/400x500" alt="Random Image">
+        </div>
+        <main class="register-container">
+          <section id="registerPage">
+            <h2 class="title">Please Register For Faldun</h2>
+            <form id="registerForm" onsubmit="handleSubmit(event)">
+  
+                <div class="msg">
+                <div class="input-container">
+                    <input name="first_name" id="first_name" type="text" placeholder="First Name" class="custom-class" onblur="validateFirstName()">
+                    <span id="first_name_error" class="error-message"></span>
+                </div>
+                <div class="input-container">
+                    <input name="last_name" id="last_name" type="text" placeholder="Last Name" class="custom-class" onblur="validatelastName()">
+                    <span id="last_name_error" class="error-message"></span>
+                </div>
+            </div>
+
+                <input name="email" id="email" type="email" placeholder="Email" class="custom-class" onblur="validateemail()">
+                <span id="email_error" class="error-msg"></span>
+
+            <div class="msg">
+                <div class="input-container">
+                    <input name="password" id="password" type="password" placeholder="Password" class="custom-class" onblur="validatepassword()">
+                    <span id="password_error" class="error-message"></span>
+                </div>
+
+                <div class="input-container">
+                    <input name="confirmpassword" id="confirmpassword" type="password" placeholder="Confirm Password" class="custom-class" onblur="validateconfirmpassword()">
+                    <span id="confirmpassword_error" class="error-message"></span>
+                </div>
+            </div>
+
+
+            <div class="msg">
+                <div class="input-container">
+                    <select name="country" id="country_select" class="custom-class" onblur="validatecountry()">
+                        <option value="">Select Country</option>
+                    </select>
+                    <span id="country_select_error" class="error-message"></span>
+                </div>
+
+                <div class="input-container">
+                    <input name="country_code" id="countrycode" type="text" placeholder="+Code" readonly class="custom-class">
+                    <span id="countrycode_error" class="error-message"></span>
+                </div>
+            </div>
+
+
+            <div class="msg">
+                <div class="input-container">
+                    <select name="university" id="select_university" class="custom-class">
+                       <option value="">Select University</option>
+                    </select>
+                    <span id="select_university_error" class="error-message"></span>
+                </div>
+                <div class="input-container">
+                    <input name="phone_number" id="phonenumber" type="text" placeholder="Phone Number" class="custom-class" onkeydown="validatephonenumber()">
+                    <span id="phonenumber_error" class="error-message"></span>
+                </div>
+            </div>
+
+            <div class="msg">
+                <input type="date" id="date" type="date_of_birth" class="custom-class">   
+            </div>
+            <div class="msg">
+                <span id="date_error" class="error-message"></span>
+            </div>
+
+            <div class="msg">
+            <select name="gender" id="gender" class="custom-class">
+                <option value="">-- Select Gender --</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="others">Others</option>
+            </select>
+            </div>
+             <div class="msg">
+                <span id="gender_error" class="error-message"></span>
+            </div>
+
+            <div style="display: flex;">
+                <input type="checkbox" name="terms">
+                <span>I Agree the terms and conditions</span>
+            </div>
+
+            <button type="submit">Register</button>
+        <p class="login">Already Have an Faldun Account? <a href="log">Login</a></p>
+
+        </form>
+        <p id="successMessage" class="success-message"></p>
+    </div>
+    </section>
+    </main>
+    </div>
+    </div>
+    </div>
+    <script src="Script.js"></script>
+</body>
+</html>
