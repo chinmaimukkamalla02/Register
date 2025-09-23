@@ -47,31 +47,27 @@ nav a:hover {
   display: flex;
   gap: 15px;
 }
-.user.icon{
-   position: relative;
-  display: inline-block;
+
+.user-icon {
+  position: fixed;    
+  top: 15px;
+  right: 20px;
+  font-size: 22px;
+  color: #333;
 }
-.badge {
-  position: absolute;
-  top: -8px;
-  right: -10px;
-  .badge {
-  position: absolute;
-  top: -8px;
-  right: -10px;
+
+.user-icon i {
+  margin-right: 6px;
+}
+
+#user-count {
   background: red;
   color: white;
-  font-size: 12px;
-  font-weight: bold;
-  padding: 2px 6px;
+  padding: 2px 8px;
   border-radius: 50%;
+  font-size: 14px;
 }
-  color: white;
-  font-size: 12px;
-  font-weight: bold;
-  padding: 2px 6px;
-  border-radius: 50%;
-}
+
 .nav-icons a {
   font-size: 25px;
   color: black;

@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Register Page</title>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -20,7 +21,7 @@
        </div>
         <div class="nav-icons">
     <a href="#" class="user"><i class="ri-user-line"></i>
-    <span id="user-count" class="badge">0</span>
+    <span id="user-count" >0</span>
     </a>
     <a href="#"><i class="ri-notification-3-line"></i></a>
   </div>   
@@ -44,22 +45,22 @@
                     <span id="first_name_error" class="error-message"></span>
                 </div>
                 <div class="input-container">
-                    <input name="last_name" id="last_name" type="text" placeholder="Last Name" class="custom-class" onblur="validatelastName()">
+                    <input name="last_name" id="last_name" type="text" placeholder="Last Name" class="custom-class" onblur="validatelastname()">
                     <span id="last_name_error" class="error-message"></span>
                 </div>
             </div>
 
-                <input name="email" id="email" type="email" placeholder="Email" class="custom-class" onblur="validateemail()">
+                <input name="email" id="email" type="email" placeholder="Email" class="custom-class" onblur="validateemail()" autocomplete="usernsme">
                 <span id="email_error" class="error-msg"></span>
 
             <div class="msg">
                 <div class="input-container">
-                    <input name="password" id="password" type="password" placeholder="Password" class="custom-class" onblur="validatepassword()">
+                    <input name="password" id="password" type="password" placeholder="Password" class="custom-class" onblur="validatepassword()"  autocomplete="new-password">
                     <span id="password_error" class="error-message"></span>
                 </div>
 
                 <div class="input-container">
-                    <input name="confirmpassword" id="confirmpassword" type="password" placeholder="Confirm Password" class="custom-class" onblur="validateconfirmpassword()">
+                    <input name="confirmpassword" id="confirmpassword" type="password" placeholder="Confirm Password" class="custom-class" onblur="validateconfirmpassword()"  autocomplete="new-password" >
                     <span id="confirmpassword_error" class="error-message"></span>
                 </div>
             </div>
@@ -67,7 +68,7 @@
 
             <div class="msg">
                 <div class="input-container">
-                    <select name="country" id="country_select" class="custom-class" onblur="validatecountry()">
+                    <select name="country" id="country_select" class="custom-class">
                         <option value="">Select Country</option>
                     </select>
                     <span id="country_select_error" class="error-message"></span>

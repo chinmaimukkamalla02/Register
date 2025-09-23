@@ -91,6 +91,7 @@ if(text){
     }
 }
 document.getElementById("phonenumber").addEventListener("blur", validatephonenumber);
+let count = 0;
 
 function handleSubmit(e){
     e.preventDefault();
@@ -114,18 +115,19 @@ function handleSubmit(e){
         icon:"success",
         confirmButtonText:"Ok"
     });
-   }
-   let count = 0;
+   
+   
 
-document.getElementById("registerForm").addEventListener("submit", function(e){
-  e.preventDefault();
-  count++;
-  document.getElementById("user-count").textContent = count;
-  this.reset();
-});
+   count++;  
+        document.getElementById("user-count").textContent = count;
 
-  
+        document.getElementById("registerForm").reset(); // reset form
+    }
 }
+
+document.getElementById("registerForm").addEventListener("submit", handleSubmit);
+  
+
 
 function refreshImage() {
   document.getElementById("randomImage").src = `https://picsum.photos/800/600?random=${Date.now()}`;
